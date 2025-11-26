@@ -1,0 +1,26 @@
+Unity generated folders
+
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+
+Local settings and machine-specific files
+
+/[Pp]rojectSettings/UserSettings.asset
+/[Pp]rojectSettings/LastCompilations.asset
+/[Pp]ackages/packages-lock.json
+
+Visual Studio / IDE files
+
+.vs/
+*.csproj
+*.unityproj
+*.sln
+
+Crash logs
+
+/Assets/AssetStoreTools/
+/Assets/AssetStoreTools/Editor/
+/Assets/AssetStoreTools/GUI/
